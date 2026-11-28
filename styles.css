@@ -79,7 +79,7 @@
 }
 .nav__inner { display: flex; align-items: center; justify-content: space-between; min-height: 76px; gap: var(--space-lg); }
 .logo { display: inline-flex; align-items: center; flex: 0 0 auto; }
-.logo img { display: block; height: 92px; width: auto; }
+.logo img { display: block; height: 110px; width: auto; }
 .nav__links { display: flex; align-items: center; gap: clamp(14px, 2vw, 30px); margin-inline: auto; }
 .nav__cta { flex: 0 0 auto; }
 .nav__cta-short { display: none; }
@@ -398,7 +398,7 @@ a.sector:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 
 }
 
 @media (max-width: 900px) {
-  .logo img { height: 60px; }
+  .logo img { height: 68px; }
   .nav__links { display: none; }
   .nav__menu { display: block; }
   .hero__character { width: 220px; right: -40px; bottom: -16px; opacity: 0.72; }
