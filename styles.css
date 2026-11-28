@@ -454,7 +454,9 @@ a.sector:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 
 @media (max-width: 640px) {
   .wordmark { font-size: var(--text-xs); letter-spacing: 0.04em; }
   .wordmark::before { display: none; }
-  .hero { padding-top: var(--space-2xl); }
+  .hero { padding-top: var(--space-2xl); aspect-ratio: auto; max-height: none; display: block; }
+  .hero__visual { margin-right: 0; margin-top: 0; }
+  .hero__image { aspect-ratio: 16 / 9; max-height: none; height: auto; }
   .hero h1 { max-width: none; }
   .hero__actions .btn { flex: 1 1 160px; }
   .hero__scope { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
