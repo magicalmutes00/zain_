@@ -83,7 +83,7 @@
 .logo { display: inline-flex; align-items: center; gap: 12px; flex: 0 0 auto; text-decoration: none; }
 .logo__mark { display: block; height: 72px; width: auto; flex: 0 0 auto; }
 .logo__wordmark { display: flex; flex-direction: column; line-height: 1; gap: 2px; }
-.logo__name { font-family: "Conthrax", sans-serif; font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 600; letter-spacing: 0.04em; color: var(--color-foreground); }
+.logo__name { font-family: "Conthrax", sans-serif; font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 600; letter-spacing: 0.04em; color: #0C325B; }
 .logo__tagline { font-family: "Gillune", sans-serif; font-size: clamp(0.55rem, 0.9vw, 0.78rem); font-weight: 700; letter-spacing: 0.08em; color: var(--color-foreground); text-transform: uppercase; white-space: nowrap; }
 .logo img { display: block; height: 110px; width: auto; }
 .nav__links { display: flex; align-items: center; gap: clamp(14px, 2vw, 30px); margin-inline: auto; }
