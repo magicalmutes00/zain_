@@ -404,7 +404,7 @@ a.sector:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 
 
 @media (max-width: 900px) {
   .hero { min-height: 0; aspect-ratio: auto; max-height: none; display: block; padding-block: var(--space-xl); }
-  .hero__visual { margin-right: 0; margin-top: 0; width: 100%; max-width: 760px; justify-self: stretch; }
+  .hero__visual { margin-right: 0; margin-left: 0; margin-top: 0; width: 100%; max-width: 760px; justify-self: stretch; }
   .hero__image { max-height: none; }
   .logo__mark { height: 48px; }
   .logo__name { font-size: 2rem; }
