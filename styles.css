@@ -114,7 +114,7 @@
 .page-hero__lead { max-width: 60ch; color: var(--color-muted-foreground); font-size: var(--text-lead); }
 
 /* Hero ------------------------------------------------------- */
-.hero { position: relative; padding-block: clamp(24px, 3vw, 40px); min-height: min(56.25vw, calc(100svh - 76px)); display: flex; align-items: center; overflow: clip; }
+.hero { position: relative; padding-block: clamp(20px, 2.5vw, 36px); aspect-ratio: 16 / 9; max-height: calc(100svh - 76px); display: flex; align-items: center; overflow: clip; }
 .hero::before {
   content: ""; position: absolute; inset: 0 0 auto 0; height: 8px;
   background: var(--color-primary);
@@ -129,13 +129,13 @@
 .hero__grid { position: relative; z-index: 1; width: 100%; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--grid-gap); align-items: center; }
 .hero__copy { grid-column: 1 / span 5; align-self: center; }
 .hero h1 { margin-bottom: var(--space-lg); }
-.hero__lead { max-width: 54ch; color: var(--color-muted-foreground); font-size: var(--text-lead); margin-bottom: var(--space-lg); }
+.hero__lead { max-width: 54ch; color: var(--color-muted-foreground); font-size: var(--text-lead); margin-bottom: var(--space-md); }
 .hero__scope { list-style: none; display: grid; grid-template-columns: repeat(2, max-content); justify-content: start; gap: var(--space-xs); margin-bottom: var(--space-xl); }
-.hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-xl); }
+.hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-lg); }
 .hero__note { color: var(--color-muted-foreground); font-size: var(--text-sm); max-width: 52ch; }
 .hero__note strong { color: var(--color-foreground); }
 .hero__visual { grid-column: 6 / span 7; display: grid; gap: var(--space-sm); align-self: center; justify-self: end; width: min(100%, 760px); margin-right: calc(-1 * var(--gutter)); }
-.hero__image { aspect-ratio: 16 / 9; height: auto; max-height: min(56svh, 520px); }
+.hero__image { aspect-ratio: 16 / 9; height: auto; max-height: min(52svh, 460px); }
 .hero__caption {
   display: flex; justify-content: space-between; gap: var(--space-md);
   border-top: 2px solid var(--color-foreground); padding-top: var(--space-sm);
