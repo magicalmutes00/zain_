@@ -78,7 +78,12 @@
   backdrop-filter: blur(10px);
 }
 .nav__inner { display: flex; align-items: center; justify-content: space-between; min-height: 76px; gap: var(--space-lg); }
-.logo { display: inline-flex; align-items: center; flex: 0 0 auto; }
+@font-face { font-family: "Conthrax"; src: url("./assets/fonts/conthrax-sb.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Gillune"; src: url("./assets/fonts/gillune-bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: swap; }
+.logo { display: inline-flex; align-items: center; flex: 0 0 auto; text-decoration: none; }
+.logo__wordmark { display: flex; flex-direction: column; line-height: 1; gap: 2px; }
+.logo__name { font-family: "Conthrax", sans-serif; font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 600; letter-spacing: 0.04em; color: var(--color-foreground); }
+.logo__tagline { font-family: "Gillune", sans-serif; font-size: clamp(0.55rem, 0.9vw, 0.78rem); font-weight: 700; letter-spacing: 0.08em; color: var(--color-foreground); text-transform: uppercase; white-space: nowrap; }
 .logo img { display: block; height: 110px; width: auto; }
 .nav__links { display: flex; align-items: center; gap: clamp(14px, 2vw, 30px); margin-inline: auto; }
 .nav__cta { flex: 0 0 auto; }
@@ -398,6 +403,8 @@ a.sector:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 
 }
 
 @media (max-width: 900px) {
+  .logo__name { font-size: 2rem; }
+  .logo__tagline { font-size: 0.5rem; white-space: normal; }
   .logo img { height: 68px; }
   .nav__links { display: none; }
   .nav__menu { display: block; }
