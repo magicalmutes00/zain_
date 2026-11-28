@@ -114,7 +114,7 @@
 .page-hero__lead { max-width: 60ch; color: var(--color-muted-foreground); font-size: var(--text-lead); }
 
 /* Hero ------------------------------------------------------- */
-.hero { position: relative; padding-block: clamp(24px, 4vw, 48px); aspect-ratio: 16 / 9; max-height: calc(100svh - 76px); display: flex; align-items: center; overflow: clip; }
+.hero { position: relative; padding-block: clamp(24px, 3vw, 40px); min-height: min(56.25vw, calc(100svh - 76px)); display: flex; align-items: center; overflow: clip; }
 .hero::before {
   content: ""; position: absolute; inset: 0 0 auto 0; height: 8px;
   background: var(--color-primary);
@@ -127,14 +127,14 @@
 .hero__art-img--alarm { right: 3%; bottom: 24px; width: clamp(58px, 5vw, 88px); opacity: 0.1; }
 .hero__character { position: absolute; right: clamp(-48px, -1vw, 8px); bottom: -20px; width: clamp(220px, 24vw, 360px); height: auto; z-index: 3; opacity: 0.92; pointer-events: none; filter: drop-shadow(0 18px 28px rgba(15,23,42,0.12)); }
 .hero__grid { position: relative; z-index: 1; width: 100%; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--grid-gap); align-items: center; }
-.hero__copy { grid-column: 1 / span 5; }
+.hero__copy { grid-column: 1 / span 5; align-self: center; }
 .hero h1 { margin-bottom: var(--space-lg); }
 .hero__lead { max-width: 54ch; color: var(--color-muted-foreground); font-size: var(--text-lead); margin-bottom: var(--space-lg); }
 .hero__scope { list-style: none; display: grid; grid-template-columns: repeat(2, max-content); justify-content: start; gap: var(--space-xs); margin-bottom: var(--space-xl); }
 .hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-xl); }
 .hero__note { color: var(--color-muted-foreground); font-size: var(--text-sm); max-width: 52ch; }
 .hero__note strong { color: var(--color-foreground); }
-.hero__visual { grid-column: 6 / span 7; display: grid; gap: var(--space-sm); align-self: start; margin-top: -24px; margin-right: calc(-1 * var(--gutter)); }
+.hero__visual { grid-column: 6 / span 7; display: grid; gap: var(--space-sm); align-self: center; justify-self: end; width: min(100%, 760px); margin-right: calc(-1 * var(--gutter)); }
 .hero__image { aspect-ratio: 16 / 9; height: auto; max-height: min(56svh, 520px); }
 .hero__caption {
   display: flex; justify-content: space-between; gap: var(--space-md);
