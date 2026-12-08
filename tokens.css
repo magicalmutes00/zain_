@@ -18,21 +18,21 @@
   --text-lead: clamp(1.0625rem, 0.6vw + 0.9rem, 1.375rem);
   --tracking-tight: -0.03em; --tracking-label: 0.12em;
 
-  /* Palette — logo-derived red, Accessible & Ethical */
-  --color-primary: #DC2626;          /* red-600 - main brand red */
-  --color-primary-strong: #B91C1C;   /* red-700 - darker red for hover */
-  --color-primary-text: #991B1B;     /* red-800 - accessible red for text on light surfaces */
-  --color-primary-on-dark: #FCA5A5;  /* red-300 - light red for text on dark surfaces */
-  --color-on-primary: #FFFFFF;       /* white on red keeps AA contrast */
-  --color-background: #FEF2F2;       /* red-50 - very light red background */
+  /* Palette — logo-derived orange, Accessible & Ethical */
+  --color-primary: #F88A32;          /* sampled from assets/ZAIN LOGO.png */
+  --color-primary-strong: #DB7418;   /* darker orange for hover */
+  --color-primary-text: #B45309;     /* accessible orange for text on light surfaces */
+  --color-primary-on-dark: #FDBA74;  /* light orange for text on dark surfaces */
+  --color-on-primary: #0F172A;       /* dark ink on orange keeps AA contrast */
+  --color-background: #FFF7ED;
   --color-surface: #FFFFFF;
-  --color-surface-muted: #FEE2E2;    /* red-100 */
+  --color-surface-muted: #FFF4E8;
   --color-foreground: #0F172A;
   --color-muted-foreground: #475569;
-  --color-border: #FECACA;           /* red-200 */
+  --color-border: #FDE3CC;
   --color-border-strong: #64748B;
-  --color-focus: #991B1B;            /* red-800 */
-  --color-error: #B91C1C;            /* red-700 - semantic error red */
+  --color-focus: #B45309;
+  --color-error: #B91C1C;            /* semantic error red, kept distinct from brand */
   --color-success: #15803D;
   --color-inverse: #0F172A;
   --color-on-inverse: #FFFFFF;
