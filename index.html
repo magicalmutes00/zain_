@@ -51,30 +51,27 @@
     </div>
   </nav>
 
-  <header class="hero" id="top">
+    <header class="hero hero--cover" id="top">
     <div class="hero__bg" aria-hidden="true">
       <img class="hero__bg-img" src="./assets/hero-pexels-alshreef-40346168.jpg" alt="" fetchpriority="high" decoding="async">
+      <div class="hero__overlay"></div>
+      <div class="hero__overlay hero__overlay--bottom"></div>
     </div>
-    <div class="hero__overlay" aria-hidden="true"></div>
     <div class="hero__art" aria-hidden="true">
       <img class="hero__art-img hero__art-img--flame" src="./assets/bg-flame.png" width="5000" height="5000" alt="" loading="lazy" decoding="async">
       <img class="hero__art-img hero__art-img--shield" src="./assets/bg-shield.svg" width="140" height="170" alt="" loading="lazy" decoding="async">
-      <img class="hero__art-img hero__art-img--alarm" src="./assets/bg-alarm.svg" width="160" height="160" alt="" loading="lazy" decoding="async">
     </div>
     <div class="container hero__inner">
       <div class="hero__content">
-        <p class="hero__kicker">Fire safety &amp; building systems · Oman</p>
-        <h1>Protect lives, property and operations.</h1>
-        <p class="hero__lead">ZAIN TECHNICAL delivers fire detection, fire protection, CCTV, electrical, plumbing and LPG systems — from design and supply to installation, testing, commissioning and maintenance.</p>
-        <ul class="hero__scope" aria-label="Scope of services">
-          <li class="tag">Design &amp; engineering</li>
-          <li class="tag">Supply &amp; installation</li>
-          <li class="tag">Testing &amp; commissioning</li>
-          <li class="tag">Service &amp; maintenance</li>
-        </ul>
+        <p class="hero__kicker hero__kicker--cover"><span class="hero__kicker-rule" aria-hidden="true"></span>Est. 2021 &middot; Oman</p>
+        <h1 class="hero__title hero__title--cover">
+          <span class="hero__title-line">Engineering systems that</span>
+          <span class="hero__title-line hero__title-line--accent">protect lives and property.</span>
+        </h1>
+        <p class="hero__lead">Fire detection and protection, CCTV, electrical, plumbing and LPG systems &mdash; designed, supplied, installed and maintained across Oman by ZAIN TECHNICAL &amp; INTEGRATED SERVICES LLC.</p>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="quote.html">Request a quote <span class="btn__arrow" aria-hidden="true">→</span></a>
-          <a class="btn btn--hero-outline" href="tel:+96892144367">Call +968 9214 4367</a>
+          <a class="btn btn--primary btn--hero" href="quote.html">Request a quote <span class="btn__arrow" aria-hidden="true">&#8594;</span></a>
+          <a class="btn btn--secondary btn--hero-ghost" href="systems.html">View our systems</a>
         </div>
         <div class="hero__trust" aria-label="Key strengths">
           <div class="hero__trust-item"><span><strong>Established 2021</strong>Engineering &amp; contracting in Oman</span></div>
@@ -84,6 +81,8 @@
         </div>
       </div>
     </div>
+    <div class="hero__scroll" aria-hidden="true"><span class="hero__scroll-line"></span><span class="hero__scroll-text">Scroll</span></div>
+    <div class="hero__accent-bar" aria-hidden="true"></div>
   </header>
   <main id="main">
     <section class="visual-strip" aria-label="Fire safety in action">
@@ -101,6 +100,46 @@
         <div class="stat-band__item"><span class="stat-band__value">5</span><span class="stat-band__label">Core systems: fire, CCTV, electrical, plumbing and LPG</span></div>
         <div class="stat-band__item"><span class="stat-band__value">End-to-end</span><span class="stat-band__label">Design, supply, install, test, commission and maintain</span></div>
         <div class="stat-band__item"><span class="stat-band__value">Oman</span><span class="stat-band__label">Serving commercial, industrial, residential and public sites</span></div>
+      </div>
+    </section>
+
+    <section class="section about-split" id="about" aria-labelledby="about-title">
+      <div class="container about-split__grid">
+        <div class="about-split__media">
+          <figure class="about-split__figure">
+            <div class="about-split__photo">
+              <img src="./assets/projects/project-fire-pump-room-installation.webp" alt="Fire pump room installation showing piping, valves and pump equipment" width="1600" height="1200" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="about-split__caption">
+              <span class="about-split__caption-rule" aria-hidden="true"></span>
+              <span class="about-split__caption-text"><strong>Project reference</strong> &mdash; Fire pump room installation. Scope details available on request.</span>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="about-split__content">
+          <p class="eyebrow">About Zain Technical</p>
+          <h2 id="about-title" class="about-split__title">A technical partner for <span class="about-split__title-accent">life safety and building systems.</span></h2>
+          <p class="about-split__lead">Established in 2021 in Oman, ZAIN TECHNICAL &amp; INTEGRATED SERVICES LLC delivers fire detection and protection, CCTV, electrical, plumbing and LPG systems for commercial, industrial, residential and public sites.</p>
+          <p class="about-split__body">From design and supply to installation, testing, commissioning and maintenance, we coordinate the technical scope so building systems are delivered with clarity and readiness.</p>
+          <div class="about-split__stats" aria-label="Key facts">
+            <div class="about-split__stat">
+              <span class="about-split__stat-value">2021</span>
+              <span class="about-split__stat-label">Established in Oman</span>
+            </div>
+            <div class="about-split__stat">
+              <span class="about-split__stat-value">5</span>
+              <span class="about-split__stat-label">Core system disciplines</span>
+            </div>
+            <div class="about-split__stat">
+              <span class="about-split__stat-value">End-to-end</span>
+              <span class="about-split__stat-label">Design through maintenance</span>
+            </div>
+          </div>
+          <div class="about-split__actions">
+            <a class="btn-link-arrow" href="about.html">About ZAIN <span aria-hidden="true">&#8594;</span></a>
+            <a class="btn btn--primary" href="quote.html">Request a quote</a>
+          </div>
+        </div>
       </div>
     </section>
     <section class="statement-band" aria-labelledby="statement-title">
@@ -268,6 +307,61 @@
           </figure>
         </div>
         <div class="detail-grid">
+          <div class="ref-box"><h3>Standards &amp; approvals</h3><p>Applicable standards, authority approvals and certifications are shared for the confirmed project scope.</p><a class="btn btn--outline" href="certificates.html">View certificates</a></div>
+          <div class="ref-box"><h3>Service documentation</h3><p>Testing, commissioning, maintenance and handover documentation can be included as part of delivery.</p><a class="btn btn--outline" href="systems.html">View systems</a></div>
+          <div class="ref-box"><h3>Project details on request</h3><p>Share your site and required systems to receive scope, product and delivery guidance.</p><a class="btn btn--outline" href="quote.html">Request a quote</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section updates" id="project-gallery" aria-labelledby="references-title">
+      <div class="container">
+        <div class="updates__head">
+          <div class="updates__head-main">
+            <p class="eyebrow">Project references</p>
+            <h2 id="references-title" class="updates__title">Selected work across <span class="updates__title-accent">Oman.</span></h2>
+            <p class="updates__lead">Selected fire system installations and supply references. Project details are available on request.</p>
+          </div>
+          <div class="updates__head-side">
+            <a class="btn-link-arrow" href="projects.html">View all projects <span aria-hidden="true">&#8594;</span></a>
+          </div>
+        </div>
+        <div class="updates__grid" aria-label="Featured project references">
+          <article class="update-card">
+            <a class="update-card__media" href="projects.html" aria-label="View Industrial fire pump room installation reference">
+              <img src="./assets/projects/project-fire-pump-room-installation.webp" alt="Industrial fire pump room installation with piping and equipment" width="1600" height="1200" loading="lazy" decoding="async">
+            </a>
+            <div class="update-card__body">
+              <p class="update-card__meta"><span class="update-card__category">Fire protection</span><span class="update-card__meta-dot" aria-hidden="true"></span><span>Project reference</span></p>
+              <h3 class="update-card__title"><a href="projects.html">Industrial fire pump room installation</a></h3>
+              <p class="update-card__text">Fire protection system installation. Project details available on request.</p>
+              <a class="update-card__link" href="projects.html">View reference <span aria-hidden="true">&#8594;</span></a>
+            </div>
+          </article>
+          <article class="update-card">
+            <a class="update-card__media" href="projects.html" aria-label="View HALA HOTEL SUITES reference">
+              <img src="./assets/projects/project-hala-hotel-suites.webp" alt="HALA HOTEL SUITES modern hotel building exterior" width="899" height="1599" loading="lazy" decoding="async">
+            </a>
+            <div class="update-card__body">
+              <p class="update-card__meta"><span class="update-card__category">Facility</span><span class="update-card__meta-dot" aria-hidden="true"></span><span>Project reference</span></p>
+              <h3 class="update-card__title"><a href="projects.html">HALA HOTEL SUITES</a></h3>
+              <p class="update-card__text">Modern hotel building exterior. Project scope available on request.</p>
+              <a class="update-card__link" href="projects.html">View reference <span aria-hidden="true">&#8594;</span></a>
+            </div>
+          </article>
+          <article class="update-card">
+            <a class="update-card__media" href="projects.html" aria-label="View Fire pump room, Barka reference">
+              <img src="./assets/projects/project-fire-pump-room-barka.webp" alt="Fire pump room installation in Barka" width="1600" height="1200" loading="lazy" decoding="async">
+            </a>
+            <div class="update-card__body">
+              <p class="update-card__meta"><span class="update-card__category">Fire protection</span><span class="update-card__meta-dot" aria-hidden="true"></span><span>Barka, Oman</span></p>
+              <h3 class="update-card__title"><a href="projects.html">Fire pump room, Barka</a></h3>
+              <p class="update-card__text">Fire pump room installation. Project details available on request.</p>
+              <a class="update-card__link" href="projects.html">View reference <span aria-hidden="true">&#8594;</span></a>
+            </div>
+          </article>
+        </div>
+        <div class="detail-grid updates__support">
           <div class="ref-box"><h3>Standards &amp; approvals</h3><p>Applicable standards, authority approvals and certifications are shared for the confirmed project scope.</p><a class="btn btn--outline" href="certificates.html">View certificates</a></div>
           <div class="ref-box"><h3>Service documentation</h3><p>Testing, commissioning, maintenance and handover documentation can be included as part of delivery.</p><a class="btn btn--outline" href="systems.html">View systems</a></div>
           <div class="ref-box"><h3>Project details on request</h3><p>Share your site and required systems to receive scope, product and delivery guidance.</p><a class="btn btn--outline" href="quote.html">Request a quote</a></div>
