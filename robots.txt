@@ -1,0 +1,6 @@
+# robots.txt for ZAIN TECHNICAL & INTEGRATED SERVICES LLC
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://zaintechoman.com/sitemap.xml
