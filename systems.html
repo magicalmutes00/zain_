@@ -52,10 +52,9 @@
   </nav>
 
   <header class="page-hero">
-    <div class="page-hero__art" aria-hidden="true">
-      <img class="page-hero__art-img page-hero__art-img--flame" src="./assets/bg-flame.png" width="5000" height="5000" alt="" loading="lazy" decoding="async">
-      <img class="page-hero__art-img page-hero__art-img--shield" src="./assets/bg-shield.svg" width="140" height="170" alt="" loading="lazy" decoding="async">
-      <img class="page-hero__art-img" src="./assets/bg-firefighter-cutout.png" width="639" height="360" alt="" loading="lazy" decoding="async">
+    <div class="page-hero__bg" aria-hidden="true">
+      <img class="page-hero__bg-img" src="./assets/hero-pump.jpg" alt="Fire pump and piping installation" loading="eager" fetchpriority="high" decoding="async">
+      <div class="page-hero__overlay"></div>
     </div>
     <div class="container">
       <p class="eyebrow">Systems and services</p>
@@ -207,6 +206,7 @@
     </div>
   </footer>
 
+  <script src="./assets/site.js"></script>
   <script>
     (function () {
       var form = document.querySelector('form[data-endpoint]');
