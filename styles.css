@@ -5,7 +5,47 @@
    Source:  design-system/fire-and-safety-co/MASTER.md
    ============================================================ */
 
-@import url("./tokens.css");
+/* Design tokens (inlined — avoids @import CORS issues with local server) */
+:root {
+  --color-primary: #F88A32;
+  --color-primary-strong: #DB7418;
+  --color-primary-text: #B45309;
+  --color-primary-on-dark: #FDBA74;
+  --color-on-primary: #0F172A;
+  --color-background: #FFF7ED;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #FFF4E8;
+  --color-foreground: #0F172A;
+  --color-ink: #0F172A;
+  --color-muted-foreground: #475569;
+  --color-border: #FDE3CC;
+  --color-border-strong: #64748B;
+  --color-focus: #B45309;
+  --color-error: #B91C1C;
+  --color-success: #15803D;
+  --color-inverse: #0F172A;
+  --color-on-inverse: #FFFFFF;
+  --color-inverse-muted: #CBD5E1;
+  --container: 1280px;
+  --gutter: clamp(20px, 5vw, 64px);
+  --grid-gap: 24px;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --weight-regular: 400; --weight-semibold: 600; --weight-bold: 700; --weight-heavy: 800;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.125rem;
+  --text-xl: 1.375rem; --text-2xl: 1.75rem; --text-3xl: 2.25rem;
+  --text-display: clamp(2.75rem, 5.5vw, 5rem);
+  --text-section: clamp(2rem, 3.4vw, 3.25rem);
+  --text-title: 1.25rem;
+  --text-lead: clamp(1.0625rem, 0.6vw + 0.9rem, 1.375rem);
+  --tracking-tight: -0.03em; --tracking-label: 0.12em;
+  --dur-fast: 150ms; --dur-base: 220ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px;
+  --space-md: 16px; --space-lg: 24px; --space-xl: 32px;
+  --space-2xl: 48px; --space-3xl: 64px;
+  --space-section: clamp(4rem, 7vw, 7rem);
+}
+
 @import url("./base.css");
 
 /* Layout ---------------------------------------------------- */
@@ -110,16 +150,21 @@
 .nav__links a:not(.btn):hover { color: #FFFFFF; background: rgba(12, 20, 34, 0.46); border-color: rgba(255,255,255,0.30); text-decoration: none; }
 .nav__links a:hover { background: rgba(12, 20, 34, 0.46); border-color: rgba(255,255,255,0.30); color: #FFFFFF; }
 .nav__links a:focus-visible, .nav__menu summary:focus-visible, .nav__menu-panel a:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 3px; }
-.nav__links a[aria-current="page"] { color: #FFFFFF; background: rgba(248,138,50,0.20); border-color: rgba(253,186,116,0.55); text-decoration: none; box-shadow: inset 0 -2px 0 var(--color-primary); }
-
 .nav.is-scrolled .nav__links a:not(.btn) {
   color: var(--color-ink); background: rgba(15,23,42,0.03);
   border-color: rgba(15,23,42,0.10); box-shadow: none;
 }
 .nav.is-scrolled .nav__links a:not(.btn):hover { background: rgba(248,138,50,0.08); border-color: rgba(248,138,50,0.28); color: var(--color-primary-strong); }
-.nav.is-scrolled .nav__links a[aria-current="page"] {
-  color: var(--color-primary-strong); background: rgba(248,138,50,0.10);
-  border-color: rgba(248,138,50,0.35); box-shadow: inset 0 -2px 0 var(--color-primary);
+
+.nav__links a:not(.btn)[aria-current="page"] { color: #FFFFFF; border-color: transparent; text-decoration: none; box-shadow: inset 0 -2px 0 var(--color-primary); background: transparent; }
+.nav__links a:not(.btn)[aria-current="page"]:hover { background: transparent; border-color: transparent; color: #FFFFFF; }
+
+/* Active link in scrolled nav - higher specificity to override base active rule */
+.nav.is-scrolled .nav__inner .nav__links a:not(.btn)[aria-current="page"] {
+  color: #DB7418 !important; border-color: transparent; box-shadow: inset 0 -2px 0 #F88A32; background: transparent;
+}
+.nav.is-scrolled .nav__inner .nav__links a:not(.btn)[aria-current="page"]:hover {
+  background: transparent; border-color: transparent; color: #DB7418 !important;
 }
 .nav.is-scrolled .nav__menu summary:hover { background: rgba(248,138,50,0.08); border-color: rgba(248,138,50,0.28); color: var(--color-primary-strong); }
 .nav.is-scrolled .nav__menu-panel {
@@ -130,7 +175,10 @@
 }
 .nav.is-scrolled .nav__menu-panel a:hover { background: rgba(248,138,50,0.08); border-color: rgba(248,138,50,0.28); color: var(--color-primary-strong); }
 .nav.is-scrolled .nav__menu-panel a[aria-current="page"] {
-  color: var(--color-primary-strong); background: rgba(248,138,50,0.10); border-color: rgba(248,138,50,0.35); box-shadow: inset 2px 0 0 var(--color-primary);
+  color: var(--color-primary-strong); border-color: transparent; box-shadow: inset 2px 0 0 var(--color-primary);
+}
+.nav.is-scrolled .nav__menu-panel a[aria-current="page"]:hover {
+  background: transparent; border-color: transparent; color: var(--color-primary-strong);
 }
 
 /* Page skeleton loading overlay (shown during internal navigation) */
@@ -245,7 +293,8 @@ body.is-page-loading .page-skeleton,
   transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
 }
 .nav__menu-panel a:hover { background: rgba(12, 20, 34, 0.50); border-color: rgba(255,255,255,0.28); color: #FFFFFF; }
-.nav__menu-panel a[aria-current="page"] { color: #FFFFFF; background: rgba(248,138,50,0.20); border-color: rgba(253,186,116,0.50); box-shadow: inset 2px 0 0 var(--color-primary); }
+.nav__menu-panel a[aria-current="page"] { color: #FFFFFF; border-color: transparent; box-shadow: inset 2px 0 0 var(--color-primary); }
+.nav__menu-panel a[aria-current="page"]:hover { background: transparent; border-color: transparent; color: #FFFFFF; }
 .nav__menu summary:hover { background: rgba(12, 20, 34, 0.46); border-color: rgba(255,255,255,0.28); }
 
 /* Inner page header ------------------------------------------ */
