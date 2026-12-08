@@ -5,23 +5,11 @@
   var nav = document.querySelector('.nav');
   function syncNav() {
     if (!nav) return;
-    var scrolled = window.scrollY > 10;
-    nav.classList.toggle('is-scrolled', scrolled);
-    updateActiveLinkColor(scrolled);
+    nav.classList.toggle('is-scrolled', window.scrollY > 10);
   }
   if (nav) {
     syncNav();
     window.addEventListener('scroll', syncNav, { passive: true });
-  }
-
-  function updateActiveLinkColor(scrolled) {
-    var activeLink = document.querySelector('.nav__links a[aria-current="page"]');
-    if (!activeLink) return;
-    if (scrolled) {
-      activeLink.style.setProperty('color', '#DB7418', 'important');
-    } else {
-      activeLink.style.removeProperty('color');
-    }
   }
 
   /* Skeleton loading effect for internal page navigation */
