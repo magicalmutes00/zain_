@@ -11,6 +11,7 @@ import {
   Lightformer,
 } from '@react-three/drei';
 import * as THREE from 'three';
+import { fbm1D, getBuildingFacadeTextures } from '../utils/proceduralNoise';
 import { SYSTEMS } from '../data/zainData';
 import {
   EquipmentPad,
@@ -83,15 +84,18 @@ function CentralFacility({ activeSystem }) {
   const ringRef = useRef();
   const coreRef = useRef();
   const accentColor = activeSystem ? activeSystem.color : '#F88A32';
+  const facadeTex = useMemo(() => getBuildingFacadeTextures(), []);
 
   useFrame((state, delta) => {
+    const t = state.clock.elapsedTime;
     if (ringRef.current) {
-      ringRef.current.rotation.z += delta * 0.25;
+      ringRef.current.rotation.z += delta * (0.25 + fbm1D(t * 0.6) * 0.08);
     }
     if (coreRef.current) {
       coreRef.current.position.y =
-        2.0 + Math.sin(state.clock.elapsedTime * 1.4) * 0.08;
+        2.0 + Math.sin(t * 1.4) * 0.08 + fbm1D(t * 1.9) * 0.045;
       coreRef.current.rotation.y += delta * 0.35;
+      coreRef.current.rotation.x = fbm1D(t * 0.8) * 0.14;
     }
   });
 
@@ -109,16 +113,20 @@ function CentralFacility({ activeSystem }) {
         <meshBasicMaterial color={accentColor} transparent opacity={0.45} />
       </mesh>
 
-      {/* Main Glass Tower */}
+      {/* Main Glass Tower with Architectural Curtain-Wall Texture + Emissive Window Lights */}
       <mesh position={[0, 1.85, 0]} castShadow receiveShadow>
         <boxGeometry args={[2.3, 3.6, 2.3]} />
         <meshPhysicalMaterial
-          color="#0d172a"
-          metalness={0.25}
-          roughness={0.14}
-          transmission={0.35}
+          color="#1e293b"
+          map={facadeTex.map}
+          emissive="#ffffff"
+          emissiveMap={facadeTex.emissiveMap}
+          emissiveIntensity={0.85}
+          metalness={0.35}
+          roughness={0.16}
+          transmission={0.22}
           transparent
-          opacity={0.78}
+          opacity={0.86}
           ior={1.45}
         />
       </mesh>
@@ -145,11 +153,30 @@ function CentralFacility({ activeSystem }) {
         </group>
       ))}
 
-      {/* Upper Penthouse / Mechanical Tier */}
+      {/* Upper Penthouse / Mechanical Tier + Rooftop HVAC Chillers */}
       <mesh position={[0, 3.88, 0]} castShadow>
         <boxGeometry args={[1.55, 0.45, 1.55]} />
         <meshStandardMaterial color="#111b33" metalness={0.85} roughness={0.22} />
       </mesh>
+      {[-0.42, 0.42].map((x) => (
+        <mesh key={x} position={[x, 4.18, -0.35]} castShadow>
+          <boxGeometry args={[0.42, 0.16, 0.52]} />
+          <meshStandardMaterial color="#1e293b" metalness={0.8} roughness={0.3} />
+        </mesh>
+      ))}
+
+      {/* Exterior Structural Corner Columns */}
+      {[
+        [-1.16, -1.16],
+        [1.16, -1.16],
+        [-1.16, 1.16],
+        [1.16, 1.16],
+      ].map(([cx, cz], idx) => (
+        <mesh key={idx} position={[cx, 1.85, cz]} castShadow>
+          <boxGeometry args={[0.1, 3.66, 0.1]} />
+          <meshStandardMaterial color="#1e293b" metalness={0.88} roughness={0.24} />
+        </mesh>
+      ))}
 
       {/* Central Life-Safety Energy Core */}
       <mesh ref={coreRef} position={[0, 2.0, 0]}>
