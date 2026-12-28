@@ -1819,6 +1819,11 @@ button {
   margin: 1.5rem auto 0;
 }
 
+.cert-card--single {
+  width: min(448px, 100%);
+  margin-inline: auto;
+}
+
 .cert-card__media--portrait {
   aspect-ratio: 3 / 4;
 }

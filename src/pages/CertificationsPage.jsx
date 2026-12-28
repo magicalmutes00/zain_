@@ -83,16 +83,16 @@ export default function CertificationsPage() {
             ))}
           </div>
 
-          {/* Third certificate: Landscape (placed below portrait certificates) */}
+          {/* Third certificate (placed below the first two) */}
           <div className="cert-landscape-grid">
             {CERTIFICATE_GALLERY.filter((c) => c.orientation === 'landscape').map((item) => (
               <button
                 key={item.title}
                 type="button"
-                className="cert-card glass-panel"
+                className="cert-card cert-card--single glass-panel"
                 onClick={() => setActiveCert(item)}
               >
-                <div className="cert-card__media cert-card__media--landscape">
+                <div className="cert-card__media cert-card__media--portrait">
                   <img src={item.src} alt={item.title} loading="lazy" />
                   <span className="cert-card__zoom">
                     <ZoomIn size={16} />
