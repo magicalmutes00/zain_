@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Flame, Camera, Zap, Droplets, Gauge, ShieldCheck, Check } from 'lucide-react';
 import EquipmentViewer3D from '../components/EquipmentViewer3D';
+import SEO from '../components/SEO';
 import { SYSTEMS } from '../data/zainData';
 
 const SYSTEM_ICONS = {
@@ -19,6 +20,11 @@ export default function SystemsPage() {
 
   return (
     <main className="page-main">
+      <SEO
+        title="3D Building & Life-Safety Systems"
+        path="/systems"
+        description="Explore Zain Technical's 5 core engineering disciplines in 3D: Fire Detection & Protection, CCTV & ELV Security, Electrical, Plumbing, and LPG systems in Oman."
+      />
       <div className="container">
         <div className="page-hero">
           <span className="eyebrow">3D Engineering Catalog</span>

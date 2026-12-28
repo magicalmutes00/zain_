@@ -16,6 +16,7 @@ import {
   Award,
 } from 'lucide-react';
 import ZainScene from '../components/ZainScene';
+import SEO from '../components/SEO';
 import { SYSTEMS, PROJECTS, COMPANY_INFO, STATS, BRANDS } from '../data/zainData';
 
 const SYSTEM_ICONS = {
@@ -99,6 +100,10 @@ export default function HomePage() {
 
   return (
     <>
+      <SEO
+        path="/"
+        description="ZAIN TECHNICAL & INTEGRATED SERVICES LLC (Est. 2021, Oman) — Interactive 3D showcase of Fire Detection & Protection, CCTV, Electrical, Plumbing, and LPG building systems."
+      />
       {/* HERO + INTERACTIVE 3D COMMAND VIEWPORT (UNTOUCHED) */}
       <section id="hero" className="hero-section">
         <ZainScene

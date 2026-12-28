@@ -1,11 +1,17 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, PackageCheck, ShieldCheck, Award } from 'lucide-react';
+import SEO from '../components/SEO';
 import { PRODUCTS, BRANDS, PRODUCT_BRANDS, WHY_CHOOSE_US } from '../data/zainData';
 
 export default function ProductsPage() {
   return (
     <main className="page-main">
+      <SEO
+        title="Fire Safety Products & Approved Brands"
+        path="/products"
+        description="UL/FM fire pumps, FM-200 systems, fire alarm panels, extinguishers, hydrants, and emergency lighting from Tyco, Honeywell, Gent, NAFFCO, Dahua, AL Aman, Elite, and SHIELD in Oman."
+      />
       <div className="container">
         <div className="page-hero">
           <span className="eyebrow">Certified Equipment Supply · Oman</span>

@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Award, ShieldCheck, CheckCircle2, ZoomIn, X, ArrowRight } from 'lucide-react';
+import SEO from '../components/SEO';
 import {
   CERTIFICATIONS,
   CERTIFICATE_GALLERY,
@@ -20,6 +21,11 @@ export default function CertificationsPage() {
 
   return (
     <main className="page-main">
+      <SEO
+        title="Certificates, Licenses & Standards"
+        path="/certificates"
+        description="ISO 9001:2015, ISO 14001:2015, ISO 45001:2018, Oman Civil Defense FFFA & Fire Extinguisher licenses, and LPG System Certification aligned with NFPA and BS 5839."
+      />
       <div className="container">
         <div className="page-hero">
           <span className="eyebrow">Quality You Can Trust · Oman</span>

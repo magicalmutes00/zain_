@@ -23,10 +23,16 @@ import {
   PROCESS_STEPS,
   WORKFORCE,
 } from '../data/zainData';
+import SEO from '../components/SEO';
 
 export default function AboutPage() {
   return (
     <main className="page-main">
+      <SEO
+        title="About Us, Ethos, Quality & Safety Policies"
+        path="/about"
+        description="Established in 2021 in Barka, Oman — Learn about ZAIN TECHNICAL & INTEGRATED SERVICES LLC, our ethos, quality and safety policies, 10-step process, and workforce."
+      />
       <div className="container">
         <div className="page-hero">
           <span className="eyebrow">Established {COMPANY_INFO.established} · Sultanate of Oman</span>

@@ -2,6 +2,7 @@ import React from 'react';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Check, ShieldCheck, Building2 } from 'lucide-react';
 import EquipmentViewer3D from '../components/EquipmentViewer3D';
+import SEO from '../components/SEO';
 import { SYSTEMS } from '../data/zainData';
 
 export default function SystemDetailPage() {
@@ -14,6 +15,11 @@ export default function SystemDetailPage() {
 
   return (
     <main className="page-main">
+      <SEO
+        title={`${system.name} (3D Specification)`}
+        path={`/systems/${system.id}`}
+        description={system.summary}
+      />
       <div className="container">
         <Link to="/systems" className="back-link">
           <ArrowLeft size={15} />

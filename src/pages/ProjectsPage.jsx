@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, MapPin, Calendar, Building2 } from 'lucide-react';
+import SEO from '../components/SEO';
 import { PROJECTS, PROJECT_GALLERY } from '../data/zainData';
 
 export default function ProjectsPage() {
@@ -20,6 +21,11 @@ export default function ProjectsPage() {
 
   return (
     <main className="page-main">
+      <SEO
+        title="Projects Delivered Across Oman"
+        path="/projects"
+        description="Completed and ongoing fire protection, fire detection, electrical, and CCTV projects across Muscat, Barka, Sohar, Salalah, Duqm, Nizwa, Ibri, and Sur in Oman."
+      />
       <div className="container">
         <div className="page-hero">
           <span className="eyebrow">Field Execution · 200+ Projects Delivered</span>

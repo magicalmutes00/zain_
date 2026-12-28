@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useSearchParams, Link } from 'react-router-dom';
 import { Send, CheckCircle2, Phone, Mail, MapPin, ShieldCheck } from 'lucide-react';
+import SEO from '../components/SEO';
 import { SYSTEMS, COMPANY_INFO } from '../data/zainData';
 
 export default function QuotePage() {
@@ -34,6 +35,11 @@ export default function QuotePage() {
 
   return (
     <main className="page-main">
+      <SEO
+        title="Request a Technical Scope & Quote"
+        path="/quote"
+        description="Request a quote for Fire Detection & Protection, CCTV, Electrical, Plumbing, or LPG systems anywhere in Oman. Call +968 9214 4367 or email info@zaintechoman.com."
+      />
       <div className="container">
         <div className="page-hero">
           <span className="eyebrow">Quote-First Response · Oman</span>
